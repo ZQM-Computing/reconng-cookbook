@@ -27,6 +27,10 @@ A **Recon-ng cookbook** for modular reconnaissance workspaces and resource scrip
 
 OSINT practitioners who run structured, module-based reconnaissance.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
